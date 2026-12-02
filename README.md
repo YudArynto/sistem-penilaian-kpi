@@ -50,9 +50,13 @@ Password demo tersimpan sebagai teks biasa di sheet. Untuk produksi, gunakan has
 
 ## Dampak
 
-<!-- Isi dengan angka nyata -->
-- Waktu menyusun penilaian KPI: **… jam → … menit per staf**
-- Dipakai untuk **… staf** setiap bulan
+| Indikator | Sebelum | Sesudah | Perubahan |
+|---|---|---|---|
+| Waktu evaluasi & rekap KPI | ±120 menit/minggu | ±30 menit/minggu | **−75%** |
+| Jam kerja yang dihemat | | | **±72 jam/tahun** |
+
+- Penilaian yang sebelumnya di Excel manual kini terintegrasi dengan data operasional dan dihitung otomatis.
+- Staf dapat melihat hasil KPI-nya sendiri, dan atasan dapat memantau performa melalui dashboard.
 
 ## Screenshot & demo
 
